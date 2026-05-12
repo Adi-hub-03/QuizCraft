@@ -1,0 +1,57 @@
+{
+  "users": {
+    "2da8f54b46b64df691c8ab3f616d8fdd": {
+      "id": "2da8f54b46b64df691c8ab3f616d8fdd",
+      "name": "Aditya",
+      "email": "aditya03walia@gmail.com",
+      "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f"
+    }
+  },
+  "quizzes": {
+    "2da8f54b46b64df691c8ab3f616d8fdd": [
+      {
+        "id": "q2",
+        "title": "Python Basics Expedition",
+        "category": "Coding",
+        "level": "Easy",
+        "description": "A beginner-friendly route through Python fundamentals.",
+        "cover": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1400&q=80",
+        "questions": [
+          {
+            "prompt": "Which keyword defines a function in Python?",
+            "options": [
+              "def",
+              "func",
+              "make",
+              "lambdae"
+            ],
+            "answer": "def"
+          },
+          {
+            "prompt": "Which data type stores key-value pairs?",
+            "options": [
+              "Dictionary",
+              "Tuple",
+              "List",
+              "String"
+            ],
+            "answer": "Dictionary"
+          },
+          {
+            "prompt": "What does len() return?",
+            "options": [
+              "Length",
+              "Type",
+              "Memory",
+              "Index"
+            ],
+            "answer": "Length"
+          }
+        ]
+      }
+    ]
+  },
+  "results": {
+    "2da8f54b46b64df691c8ab3f616d8fdd": []
+  }
+}
